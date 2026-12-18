@@ -1,0 +1,8 @@
+title = AutoBots
+description = Autonomous AI vehicles for Teardown. Currently: FPV scout drone.
+author = You
+version = 0.1.0
+api = 1
+icon = icon.png
+description = Autonomous AI vehicles for Teardown. Drone scanner + Scout diagnostic rover.   # [CHANGED]
+version = 0.2.0                                                                              # [CHANGED]

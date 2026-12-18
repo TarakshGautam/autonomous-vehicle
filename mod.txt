@@ -1,0 +1,53 @@
+Roadmap: Drone => The Scout => The Repair Man => The Dump truck => The Destroyer.
+
+Functionality of Vehicles and Tools:
+1. The Scout: This vehicles will have 6 small wheels with a rotatable camera.
+	This vehicle with AI will roam around the Map without touching the obstacles and walls and with AI, it will scan the Map if it found any vehicle less than 99 vehicle health/condition. [health => vehicle condition].
+This vehicle will have to go physically near the vehicle with less than 99% vehicle condition and when its near the vehicle, he will send a shockwave effect over the damaged vehicle and that shockwave will be like a AI health checker in the vehicle and that AI will have 10 sec to check the vehicle condition like it will see if the vehicle cant move or damage or stuck anywhere or very terrible weak like 10-20% condition. After that it will show report to user like notification and also send that report to repair man.
+
+2. The Repair Man: This vehicle will have similar appearance as the German tank Goose Grand
+	After receiving the information from the Scout. The Repair man act accotingly:
+		1. if the vehicle is stuck: it uses its arms and crane to pull that car and put it down on the road.
+		2. if the vehicle is extremely damage: it uses its chainsaw to demonlish that car and call the dump man.
+		3. if the vehicle is completely destroyed: it calls dump man.
+
+3. The Dump Man: There is a dump truck in the "Greenwash Gambit Workshop" name: dump truck. {you can its infrastructure but just add a crane.}
+	This will listen to the repair man and with crane, it will put all the demolished vehicle and its parts on its bed and dump it road side or dump it free land far away from the main map. {but not any proper location}
+
+4. The drone: They are FOV Drone with camera, they will roam around the map and scan like Scout. Its just a helper
+
+5. The Destroyer: A military HumveeRoadmap: Drone => The Scout => The Repair Man => The Dump truck => The Destroyer.
+
+Functionality of Vehicles and Tools:
+1. The Scout: This vehicles will have 6 small wheels with a rotatable camera.
+	This vehicle with AI will roam around the Map without touching the obstacles and walls and with AI, it will scan the Map if it found any vehicle less than 99 vehicle health/condition. [health => vehicle condition].
+This vehicle will have to go physically near the vehicle with less than 99% vehicle condition and when its near the vehicle, he will send a shockwave effect over the damaged vehicle and that shockwave will be like a AI health checker in the vehicle and that AI will have 10 sec to check the vehicle condition like it will see if the vehicle cant move or damage or stuck anywhere or very terrible weak like 10-20% condition. After that it will show report to user like notification and also send that report to repair man.
+
+2. The Repair Man: This vehicle will have similar appearance as the German tank Goose Grand
+	After receiving the information from the Scout. The Repair man act accotingly:
+		1. if the vehicle is stuck: it uses its arms and crane to pull that car and put it down on the road.
+		2. if the vehicle is extremely damage: it uses its chainsaw to demonlish that car and call the dump man.
+		3. if the vehicle is completely destroyed: it calls dump man.
+
+3. The Dump Man: There is a dump truck in the "Greenwash Gambit Workshop" name: dump truck. {you can its infrastructure but just add a crane.}
+	This will listen to the repair man and with crane, it will put all the demolished vehicle and its parts on its bed and dump it road side or dump it free land far away from the main map. {but not any proper location}
+
+4. The drone: They are FOV Drone with camera, they will roam around the map and scan like Scout. Its just a helper
+
+5. The Destroyer: A military Humvee
+It's to protect robot from the player who are sabotaging the autonomous vehicles.
+
+Instructions:
+1. All these 4 vehicles can be either automated or user can can also use it.
+2. They all are going to be spawnable anywhere
+3. Their design must be realistic 3d and in proper coloring and detailing.
+4. The mod must be optimized.
+5. All the functionality of the vehicles must be proper.
+It's to protect robot from the player who are sabotaging the autonomous vehicles.
+
+Instructions:
+1. All these 4 vehicles can be either automated or user can can also use it.
+2. They all are going to be spawnable anywhere
+3. Their design must be realistic 3d and in proper coloring and detailing.
+4. The mod must be optimized.
+5. All the functionality of the vehicles must be proper.

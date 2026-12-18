@@ -1,0 +1,9 @@
+<!-- [CHANGED] Added Dump Truck prefab entry. -->
+<mod version="1.0.0">
+    <group name="AutoBots">
+        <prefab name="Scout Drone"  path="prefabs/drone.xml"/>
+        <prefab name="Scout Rover"  path="prefabs/scout.xml"/>
+        <prefab name="Repair Man"   path="prefabs/repairman.xml"/>
+        <prefab name="Dump Truck"   path="prefabs/dumptruck.xml"/>   <!-- NEW -->
+    </group>
+</mod>
